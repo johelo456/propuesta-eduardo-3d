@@ -50,7 +50,7 @@ export function LogoIntro({ visible, onComplete }: LogoIntroProps) {
     >
       {/* Exacta animación Liquid Glass WebGL2 de Bodega Privada calibrada a morado/azul */}
       <GlassIconReveal
-        logo="/johelo-logo-white.png"
+        logo="./johelo-logo-white.png"
         look="dark"
         background="#0C0824"
         plateColor="#1B134F"

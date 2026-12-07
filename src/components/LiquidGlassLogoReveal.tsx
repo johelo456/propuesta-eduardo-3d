@@ -926,7 +926,7 @@ export function GlassIconReveal({
   onClick,
   ...props
 }: GlassIconRevealProps) {
-  const effectiveLogo = logo || svg || "/johelo-logo-white.png";
+  const effectiveLogo = logo || svg || "./johelo-logo-white.png";
   const effectiveTileSize = tileSize ?? size;
   const wrapRef = React.useRef<HTMLDivElement>(null);
   const engineRef = React.useRef<ReturnType<typeof startEngine> | null>(null);

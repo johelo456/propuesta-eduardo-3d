@@ -50,7 +50,7 @@ export function HeroSection({ onReplayIntro }: HeroSectionProps) {
           <div className="panel-luminous-strong relative w-full overflow-hidden rounded-[2.25rem] p-3">
             <div className="relative h-[300px] w-full overflow-hidden rounded-[1.7rem] bg-[#0c0824]">
               <GlassIconReveal
-                logo="/johelo-logo-white.png"
+                logo="./johelo-logo-white.png"
                 look="dark"
                 background="#0c0824"
                 plateColor="#1e1557"

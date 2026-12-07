@@ -16,7 +16,7 @@ export function Footer({ onReplayIntro }: FooterProps) {
       <div className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-6 px-5 py-10 sm:flex-row sm:px-8">
         <div className="flex items-center gap-4">
           <img
-            src="/johelo-logo-white.png"
+            src="./johelo-logo-white.png"
             alt={STUDIO_NAME}
             className="h-11 w-auto object-contain drop-shadow-[0_0_16px_rgba(139,92,246,0.5)]"
           />

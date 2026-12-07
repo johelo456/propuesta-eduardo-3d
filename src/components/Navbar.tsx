@@ -20,7 +20,7 @@ export function Navbar() {
         >
           <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-violet-300/25 bg-gradient-to-br from-violet-600/35 to-blue-600/35 p-1.5 shadow-[0_0_20px_-4px_rgba(139,92,246,0.65)] transition group-hover:border-sky-300/55">
             <img
-              src="/johelo-logo-white.png"
+              src="./johelo-logo-white.png"
               alt={STUDIO_NAME}
               className="h-full w-auto object-contain"
             />
