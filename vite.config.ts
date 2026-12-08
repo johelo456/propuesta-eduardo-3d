@@ -7,6 +7,10 @@ export default defineConfig({
   plugins: [react(), tailwindcss()],
   build: {
     rollupOptions: {
+      input: {
+        main: 'index.html',
+        brief: 'brief/index.html',
+      },
       output: {
         manualChunks: {
           three: ['three', '@react-three/fiber', '@react-three/drei'],
